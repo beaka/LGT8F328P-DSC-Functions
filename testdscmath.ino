@@ -123,32 +123,5 @@ void setup() {
 int16_t result, resultsin, resultcos;
 void loop() {
   // Empty loop
-  //PINB |= (1 << PB4);
   
-  //digitalWrite(13, 1);
-  //delay(10);
-  //digitalWrite(13, 0);
-  //delay(10);
-while(1){
-  for (int16_t i = 1; i < 100; i++) {
-    //
-    //digitalWrite(13, 1);
-    PINB |= (1 << PB5);
-    
-    //uDSU_Math::sincos_cordic(i, &resultsin, &resultcos);
-     resultsin = uDSU_Math::sin_q14(i);
-     resultcos = uDSU_Math::cos_q14(i);
-//digitalWrite(13, 0);
-
-    result = resultsin + resultcos;
-    PINB |= (1 << PB5);
-    //
-    
-  }
-  result = 0;
-}
-  //delay(100);
-  //Serial.println(result);
-
-  //PINB |= (1 << PB4);
 }
